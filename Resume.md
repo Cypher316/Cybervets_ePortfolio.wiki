@@ -14,8 +14,8 @@ While serving in the U.S. Air Force as a Staff Sergeant and studying at Universi
 
 
 
-CENTERS FOR MEDICAID AND MEDICARE
-Cybervets Apprenticeship 
+**CENTERS FOR MEDICAID AND MEDICARE**
+**Cybervets Apprenticeship **
 
 •	Selected to participate in 6-month apprenticeship to learn technical skills from cybersecurity subject matter experts.
 
@@ -30,8 +30,8 @@ Cybervets Apprenticeship
 •	Continuous research of cybersecurity tools, methods, and trends 
 
 
-JOINT BASE ANDREWS
-Base Defense Operations Center Controller
+**JOINT BASE ANDREWS**
+**Base Defense Operations Center Controller**
 
 •	Responsible for triage of all security events covering 175 alarmed munitions facilities, restricted areas, and active flightline. Dispatches 
 all on-duty law enforcement patrols to reported criminal activity within Joint Base Andrews. 
@@ -46,8 +46,8 @@ all on-duty law enforcement patrols to reported criminal activity within Joint B
 
 
 
-AVIANO AIR BASE
-Electronic Security Systems Specialist
+**AVIANO AIR BASE**
+**Electronic Security Systems Specialist**
 
 •	Selected to assist in the developmental and operational testing of upgraded electronic Weapons Security System (WS3). Identified and patched system network vulnerabilities. 
 
@@ -60,8 +60,8 @@ Electronic Security Systems Specialist
 •	Managed the routine testing, maintenance, and operability of 825 Intrusion Detection System (IDS) alarm sensors, and 32 sensor zones covering $40M nuclear surety network. 
 
 
-EDUCATION	
-UNIVERSITY OF MARYLAND GLOBAL CAMPUS 
+**EDUCATION	**
+**UNIVERSITY OF MARYLAND GLOBAL CAMPUS **
 
 BS in Cybersecurity Technology (GPA 3.5)
 Undergraduate Certificate in Cyber Threat Hunting	2020-Present
@@ -71,7 +71,7 @@ COMMUNITY COLLEGE OF THE AIR FORCE
 Associates of Science in Criminal Justice	2017-2020
 
 
-AWARDS AND SKILLS	
+**AWARDS AND SKILLS	**
  
 •	GIAC Security Essentials (GSEC) Certified
 
