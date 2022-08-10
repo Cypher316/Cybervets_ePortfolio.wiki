@@ -15,7 +15,7 @@ While serving in the U.S. Air Force as a Staff Sergeant and studying at Universi
 
 
 **CENTERS FOR MEDICAID AND MEDICARE**
-**Cybervets Apprenticeship **
+**Cybervets Apprenticeship**
 
 •	Selected to participate in 6-month apprenticeship to learn technical skills from cybersecurity subject matter experts.
 
