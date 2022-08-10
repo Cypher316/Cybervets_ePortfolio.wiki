@@ -1,7 +1,11 @@
 CELISSE CARR
+
 Washington, DC and Baltimore, MD Metropolitan Area
+
 celisse.carr@gmail.com
+
 (781)-859-7876
+
 Active Top Secret/SCI
 
 
