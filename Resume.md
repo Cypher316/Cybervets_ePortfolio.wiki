@@ -1,16 +1,23 @@
-> CELISSE CARR
-
-> Washington, DC and Baltimore, MD Metropolitan Area
-
-> celisse.carr@gmail.com
-
-> (781)-859-7876
-
-> Active Top Secret/SCI
-
+<p align='center'>
+CELISSE CARR
+</p>
+<p align='center'>
+Washington, DC and Baltimore, MD Metropolitan Area
+</p>
+<p align='center'>
+celisse.carr@gmail.com
+</p>
+<p align='center'>
+(781)-859-7876
+</p>
+<p align='center'>
+Active Top Secret/SCI
+</p>
 
 
 While serving in the U.S. Air Force as a Staff Sergeant and studying at University of Maryland Global Campus, I discovered a passion and talent for cybersecurity. At the conclusion of my Active-Duty contract, I look forward to entering the civilian sector to utilize my military background, and education to keep people, systems, and infrastructure secure.
+
+
 
 
 
